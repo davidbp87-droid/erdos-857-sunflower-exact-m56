@@ -1,0 +1,19 @@
+n=5 k=5 target=28 sunflowers=21 Cadical195: SAT (0.00s) OK
+n=5 k=5 target=28 sunflowers=21 Glucose4: SAT (0.07s) OK
+n=5 k=5 target=29 sunflowers=21 Cadical195: UNSAT (0.00s) OK
+n=5 k=5 target=29 sunflowers=21 Glucose4: UNSAT (0.00s) OK
+n=6 k=5 target=51 sunflowers=272 Cadical195: SAT (0.07s) OK
+n=6 k=5 target=51 sunflowers=272 Glucose4: SAT (0.10s) OK
+n=6 k=5 target=52 sunflowers=272 Cadical195: UNSAT (0.80s) OK
+n=6 k=5 target=52 sunflowers=272 Glucose4: UNSAT (0.74s) OK
+n=6 k=6 target=59 sunflowers=28 Cadical195: SAT (0.01s) OK
+n=6 k=6 target=59 sunflowers=28 Glucose4: SAT (0.01s) OK
+n=6 k=6 target=60 sunflowers=28 Cadical195: UNSAT (0.00s) OK
+n=6 k=6 target=60 sunflowers=28 Glucose4: UNSAT (0.07s) OK
+n=7 k=6 target=111 sunflowers=469 Cadical195: SAT (1.00s) OK
+n=7 k=6 target=111 sunflowers=469 Glucose4: SAT (0.50s) OK
+n=7 k=6 target=112 sunflowers=469 Cadical195: UNSAT (27.80s) OK
+n=7 k=6 target=112 sunflowers=469 Glucose4: UNSAT (32.69s) OK
+n=7 k=5 target=87 sunflowers=2814 Cadical195: SAT (5.89s) OK
+n=7 k=5 target=87 sunflowers=2814 Glucose4: SAT (2.10s) OK
+ALL SOLVER CHECKS PASSED

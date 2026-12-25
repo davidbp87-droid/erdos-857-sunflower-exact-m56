@@ -1,0 +1,8 @@
+OK n=5 k=5 size=28 m(5,5) >= 29 [pattern+bruteforce]
+OK n=6 k=5 size=51 m(6,5) >= 52 [pattern+bruteforce]
+OK n=7 k=5 size=87 m(7,5) >= 88 [pattern]
+OK n=6 k=6 size=59 m(6,6) >= 60 [pattern]
+OK n=7 k=6 size=111 m(7,6) >= 112 [pattern]
+OK negative control: planted 5-sunflower detected
+OK negative control: 5 singletons detected as sunflower
+ALL CHECKS PASSED
