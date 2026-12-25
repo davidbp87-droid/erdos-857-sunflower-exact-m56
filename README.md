@@ -60,10 +60,16 @@ family of size >= T; UNSAT at target T+1 proves m(n,k) = T+1 given a T-family.
 - `code/unsat_check.py` (requires python-sat) re-derives both sides with
   CaDiCaL and Glucose 4 independently. Logs in `logs/`.
 - `code/search.py n k target` reproduces individual SAT/UNSAT queries.
-- Caveat: UNSAT results rest on the two SAT solvers; no DRAT/LRAT certificate
-  is included. The encoding has no symmetry breaking, so the only trusted
-  components are the sunflower generation (also used, independently coded, in
-  the stdlib verifier) and the solvers.
+- DRAT certificates (added 2026-12-25): `proofs/` contains DIMACS CNFs
+  for all four UNSAT sides (m55_t29, m65_t52, m66_t60, m76_t112; the
+  last is the m(7,6) <= 112 side: 1008 variables, 18230 clauses, 469
+  sunflower clauses) with binary DRAT proofs from CaDiCaL 3.1.1, each
+  checked with drat-trim (`s VERIFIED`; log for m(7,6) in
+  `logs/m76_t112_drat_trim.log`). `code/make_cnf.py` (stdlib only,
+  totalizer cardinality encoding) regenerates the CNFs byte-identically.
+  The encoding has no symmetry breaking, so the only trusted components
+  are the sunflower generation (also used, independently coded, in the
+  stdlib verifier) and the DRAT checker.
 
 Run:
 ```
